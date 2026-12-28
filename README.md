@@ -1,17 +1,51 @@
-# student_asistant_app
+# Studora — Student Assistant Prototype
 
-A new Flutter project.
+A Flutter student-productivity prototype bringing academic planning and study tools into a single feature-based application.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Assignments, exams, deadlines and attendance tracking interfaces
+- Notes, academic profile and study planner
+- GPA and CGPA calculator screens
+- Study timer and progress dashboard
+- AI chat, summary, flashcard and MCQ interfaces
 
-A few resources to get you started if this is your first Flutter project:
+## Technology stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter · Dart · Custom AppState and inherited application state
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+### Prerequisites
+
+- Flutter SDK and Dart compatible with [the project manifest](pubspec.yaml) (Dart constraint: `^3.12.2`).
+- A supported device/emulator and the required platform development tools.
+
+### Run locally
+
+```bash
+git clone https://github.com/ShaheerAli5/student_asistant_app.git
+cd student_asistant_app
+flutter pub get
+flutter run
+```
+
+### Development checks
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Code overview
+
+- [`lib/features/`](lib/features/)
+- [`lib/models/`](lib/models/)
+- [`lib/services/app_state.dart`](lib/services/app_state.dart)
+- [`lib/mock_data/mock_data.dart`](lib/mock_data/mock_data.dart)
+
+## Project status
+
+The app contains mock data and local application state. AI and authentication interfaces should be treated as prototype flows, not verified live AI or account services.
+
+Setup commands are provided as a development guide; a build or live deployment has not been verified as part of this documentation update.
